@@ -1,0 +1,3 @@
+# Python dependencies for robot control
+RPi.GPIO>=0.7.0
+picamera>=1.13
